@@ -1,0 +1,7 @@
+nano testkeylogger.txt
+começando aqui a testar o keylogget? [BACKSPACE]  [BACKSPACE] r?] [BACKSPACE] 
+
+usu´ario? teste
+senha? hduadha@43xy
+cat te	
+c
